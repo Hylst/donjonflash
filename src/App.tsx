@@ -324,7 +324,7 @@ export default function App() {
             </button>
           </div>
           <div className="text-[10px] text-slate-500 tracking-wide mt-4 text-center">
-            Hylst - Geoffroy · avec l'aide d'une IA · v6.0 Donjon Évolutif & Expérience
+            Hylst - Geoffroy · avec l'aide d'une IA · Graphismes générés par IA · v6.0 Donjon Évolutif & Expérience
           </div>
         </div>
       )}
