@@ -419,6 +419,7 @@ export default function App() {
               <div className="flex items-center gap-1.5 flex-shrink-0">
                 <button
                   onClick={togglePause}
+                  aria-label={paused ? 'Reprendre la partie' : 'Mettre en pause'}
                   className={`h-9 w-9 sm:h-10 sm:w-10 rounded-xl border active:scale-95 flex items-center justify-center text-sm font-black transition-all cursor-pointer ${paused ? 'bg-amber-500 text-slate-950 border-amber-400 shadow-[0_0_15px_gold]' : 'bg-slate-900/90 text-slate-300 border-slate-700'}`}
                   title="Pause / Tuto (Échap)"
                 >
@@ -426,6 +427,7 @@ export default function App() {
                 </button>
                 <button
                   onClick={muteAudio}
+                  aria-label={hud.isMuted ? 'Réactiver le son' : 'Couper le son'}
                   className="h-9 w-9 sm:h-10 sm:w-10 rounded-xl bg-slate-900/90 border border-slate-700 text-slate-300 active:scale-95 flex items-center justify-center text-base cursor-pointer"
                   title={hud.isMuted ? 'Réactiver Son' : 'Couper Son'}
                 >
